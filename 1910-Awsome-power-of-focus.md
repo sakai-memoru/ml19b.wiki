@@ -1,9 +1,15 @@
-﻿# 1910-Awsome-power-of-focus
+﻿---
+created: 2019-10-11T20:47:15+09:00
+file name: 1910-Awsome-power-of-focus.md
+---
+# 1910-Awsome-power-of-focus
 
 ## overview
 - 集中状態を如何に作るかを知るために、ヒトの心の基本的なシステムを理解し、そのシステムがどのように集中状態と結びつくのかを把握する。
 
 ## keywords
+
+- 集中状態
 
 ## key phrases
 
