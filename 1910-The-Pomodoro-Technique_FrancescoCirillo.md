@@ -1,10 +1,11 @@
 ﻿---
-created: 2019-10-15T20:11:40+09:00
+created: 2019-10-16T15:22:19+09:00
 file name: 1910-The-Pomodoro-Technique_FrancescoCirillo.md
 ---
 # 1910-The-Pomodoro-Technique_FrancescoCirillo
 
 ## overview
+
 
 - 目の前の課題に集中して、特定の時間以内に目標を達成するために、そして時間の自己コントロールを取り戻すために、Pomodoro Techniqueはある。
 - 課題への集中を邪魔する最大の原因は、私たちの中にある。｢内的中断｣を引き起こす要因に、対処する最善の方法は、それを受け言えたうえで、穏やかに対処することだ。
