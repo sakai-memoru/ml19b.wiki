@@ -1,7 +1,7 @@
 ---
 created: 2019-10-09T11:36:26+09:00
 ---
-# Draft
+# 1910-why-we-get-used-to-interpreter-language
 
 ## Contents
 

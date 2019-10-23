@@ -2,7 +2,7 @@
 created: 2019-10-11T21:27:13+09:00
 file name: Dump.md
 ---
-# 2019/10/11 21:29 Dump
+# 1910-Technical-Asset-And-Debt
 
 ## overview
 
