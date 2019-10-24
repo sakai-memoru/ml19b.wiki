@@ -1,5 +1,5 @@
 ﻿---
-created: 2019-10-16T17:16:52+09:00
+created: 2019-10-24T10:38:05+09:00
 file name: 1910-Windows10-Shortcuts.md
 ---
 # 1910-Windows10-Shortcuts
